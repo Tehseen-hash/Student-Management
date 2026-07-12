@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "fullName": "Ali Khan",
+    "email": "ali@gmail.com",
+    "department": "Computer Science",
+    "semester": 6
+  },
+  {
+    "id": 2,
+    "fullName": "Ahmed Hassan",
+    "email": "ahmed@gmail.com",
+    "department": "Software Engineering",
+    "semester": 4
+  },
+  {
+    "id": 4,
+    "fullName": "Tehseen Khalid",
+    "email": "tehseen@gmail.com",
+    "department": "Computer Science",
+    "semester": 7
+  },
+  {
+    "id": 5,
+    "fullName": "Wali",
+    "email": "wali@gmail.com",
+    "department": "English",
+    "semester": 5
+  },
+  {
+    "id": 6,
+    "fullName": "waqas",
+    "email": "waqas@gmail.com",
+    "department": "Management",
+    "semester": 6
+  }
+]

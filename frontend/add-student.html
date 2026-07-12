@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Student - Student Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Student Management</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card" style="max-width: 500px; margin: 0 auto;">
+      <h2>Add New Student</h2>
+      <br>
+      <div id="error-message" class="error-message"></div>
+      
+      <form id="add-student-form">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. John Doe">
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="e.g. john@example.com">
+        </div>
+        
+        <div class="form-group">
+          <label for="department">Department</label>
+          <input type="text" id="department" name="department" placeholder="e.g. Computer Science">
+        </div>
+        
+        <div class="form-group">
+          <label for="semester">Semester</label>
+          <input type="number" id="semester" name="semester" placeholder="e.g. 5">
+        </div>
+        
+        <div style="display: flex; gap: 10px; justify-content: center;">
+          <button type="submit" class="btn">Save</button>
+          <button type="reset" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
