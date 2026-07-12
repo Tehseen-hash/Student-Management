@@ -1,17 +1,10 @@
 [
   {
     "id": 1,
-    "fullName": "Ali Khan",
+    "fullName": "Ali",
     "email": "ali@gmail.com",
     "department": "Computer Science",
     "semester": 6
-  },
-  {
-    "id": 2,
-    "fullName": "Ahmed Hassan",
-    "email": "ahmed@gmail.com",
-    "department": "Software Engineering",
-    "semester": 4
   },
   {
     "id": 4,
@@ -33,5 +26,12 @@
     "email": "waqas@gmail.com",
     "department": "Management",
     "semester": 6
+  },
+  {
+    "id": 7,
+    "fullName": "waqar",
+    "email": "waqas@gmail.com",
+    "department": "English",
+    "semester": 4
   }
 ]
